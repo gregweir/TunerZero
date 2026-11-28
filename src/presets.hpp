@@ -10,8 +10,8 @@
 namespace tz {
 
 // One course of strings. midi[0] is the course pitch; for a doubled course
-// (strings == 2) midi[1] is the second string, an equal pitch (unison, the
-// mandolin) or the course pitch an octave up (octave pair, the bouzouki).
+// (strings == 2) midi[1] gives the target for the second string. In unison
+// setups it equals midi[0].
 // For a single string course (strings == 1) midi[1] is unused and 0.
 struct Course {
   int midi[2];
@@ -26,7 +26,7 @@ struct Preset {
   const char* tuning;       // e.g. "Drop D"
   Course courses[6];
   int course_count;
-  bool all_unison;          // mandolin-style doubled unison courses
+  bool all_unison;          // all courses are doubled in unison
 };
 
 inline constexpr std::size_t kPresetCount = 12;

@@ -60,6 +60,8 @@ void check_doubled_courses(const tz::Preset& preset, const char* instrument,
         CHECK(preset.courses[i].strings == 2);
         CHECK(preset.courses[i].midi[0] == expected_pairs[i][0]);
         CHECK(preset.courses[i].midi[1] == expected_pairs[i][1]);
+        CHECK(tz::string_midi(preset, 2 * i) == expected_pairs[i][0]);
+        CHECK(tz::string_midi(preset, 2 * i + 1) == expected_pairs[i][1]);
         if (all_unison) {
             CHECK(preset.courses[i].midi[0] == preset.courses[i].midi[1]);
         } else {
@@ -139,18 +141,18 @@ int main() try {
         check_single_courses(kPresets[9], "Irish Tenor Banjo", "Standard", midi, 4);
     }
 
-    // Irish bouzouki: octave-paired courses over GDAD / GDAE bases.
+    // Irish bouzouki: eight targets in all-unison GDAD and GDAE.
     {
-        int pairs[][2] = {{43, 55}, {50, 62}, {57, 69}, {62, 74}};
-        check_doubled_courses(kPresets[10], "Irish Bouzouki", "GDAD", pairs, 4, false);
+        int pairs[][2] = {{43, 43}, {50, 50}, {57, 57}, {62, 62}};
+        check_doubled_courses(kPresets[10], "Irish Bouzouki", "GDAD", pairs, 4, true);
     }
     {
-        int pairs[][2] = {{43, 55}, {50, 62}, {57, 69}, {64, 76}};
-        check_doubled_courses(kPresets[11], "Irish Bouzouki", "GDAE", pairs, 4, false);
+        int pairs[][2] = {{43, 43}, {50, 50}, {57, 57}, {64, 64}};
+        check_doubled_courses(kPresets[11], "Irish Bouzouki", "GDAE", pairs, 4, true);
     }
 
     // The two GDAE-family entries are distinct presets (different instruments,
-    // different stringing, different octaves), not duplicate rows.
+    // different stringing and course layout), not duplicate rows.
     CHECK(std::string(kPresets[9].instrument) != std::string(kPresets[11].instrument));
     CHECK(string_count(kPresets[9]) == 4);
     CHECK(string_count(kPresets[11]) == 8);

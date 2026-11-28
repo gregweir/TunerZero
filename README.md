@@ -6,7 +6,7 @@ Offline instrument tuner for **M5Stack Cardputer Zero** (Linux/aarch64, Raspberr
 
 Play one string at a time into the built-in microphone. **Chromatic** mode shows the nearest note and its octave, the measured frequency in Hz, and the difference in cents. **Instrument** mode locks the target to the string or course you select. The large note name, meter and text tell you whether to tune up or down.
 
-The 12 presets cover standard guitar, Drop D, DADGAD, Open G and Open D; standard violin and mandolin; five-string banjo in Open G and Double C; Irish tenor banjo in GDAE; and Irish bouzouki in GDAD and GDAE. The bouzouki presets model octave-paired courses; use Chromatic mode for strings arranged differently.
+The 12 presets cover standard guitar, Drop D, DADGAD, Open G and Open D; standard violin and mandolin; five-string banjo in Open G and Double C; Irish tenor banjo in GDAE; and Irish bouzouki in GDAD and GDAE. Both Irish bouzouki presets tune each pair in unison. If your instrument is strung for octave pairs on the two bass courses, use Chromatic mode with the pitches specified by your instrument or string maker. See [McNeela’s Irish bouzouki tuning tables](https://blog.mcneelamusic.com/learn-how-to-tune-your-irish-bouzouki/).
 
 Press Space for a reference tone. The small speaker can be hard to hear on low strings, so Tab raises the tone by one or two octaves without changing the meter’s tuning target. Set A4 between 415 and 466 Hz in 0.1 Hz steps. Backspace resets it to 440 Hz. The app remembers your settings in `$XDG_CONFIG_HOME/tunerzero/state` (default: `~/.config/tunerzero/state`).
 

@@ -2,7 +2,7 @@
 // published references before encoding (guitar SPN tables; violin/mandolin
 // G3-D4-A4-E5; banjo gDGBD and gCGCD with a HIGH G4 fifth string; Irish tenor
 // banjo G2-D3-A3-E4; Irish bouzouki GDAD/GDAE course bases). Doubled courses:
-// mandolin pairs are unison, bouzouki pairs are octaves.
+// mandolin and the included Irish bouzouki setups use unison pairs.
 #include "presets.hpp"
 
 namespace tz {
@@ -91,20 +91,21 @@ const std::array<Preset, kPresetCount> kPresets = {{
       {{64, 0}, 1}},  // E4
      4, false},
 
-    // Irish bouzouki: courses that are OCTAVE pairs (course pitch + its
-    // upper octave), distinct from the mandolin's unison doubling.
+    // Irish bouzouki: all-unison GDAD and GDAE. Some instruments use
+    // strings gauged for octaves on the two bass courses; use Chromatic
+    // with the maker's pitches for those setups.
     {"Irish Bouzouki", "GDAD",
-     {{{43, 55}, 2},  // G2 + G3
-      {{50, 62}, 2},  // D3 + D4
-      {{57, 69}, 2},  // A3 + A4
-      {{62, 74}, 2}}, // D4 + D5
-     4, false},
+     {{{43, 43}, 2},  // G2 + G2
+      {{50, 50}, 2},  // D3 + D3
+      {{57, 57}, 2},  // A3 + A3
+      {{62, 62}, 2}}, // D4 + D4
+     4, true},
     {"Irish Bouzouki", "GDAE",
-     {{{43, 55}, 2},  // G2 + G3
-      {{50, 62}, 2},  // D3 + D4
-      {{57, 69}, 2},  // A3 + A4
-      {{64, 76}, 2}}, // E4 + E5
-     4, false},
+     {{{43, 43}, 2},  // G2 + G2
+      {{50, 50}, 2},  // D3 + D3
+      {{57, 57}, 2},  // A3 + A3
+      {{64, 64}, 2}}, // E4 + E4
+     4, true},
 }};
 
 namespace {
