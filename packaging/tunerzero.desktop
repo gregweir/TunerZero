@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=TunerZero
+Comment=Offline instrument tuner for Cardputer Zero
+Exec=/usr/bin/tunerzero
+Icon=share/images/tunerzero.png
+Terminal=false
+Categories=AudioVideo;Utility;
+StartupNotify=false

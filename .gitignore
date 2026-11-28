@@ -1,0 +1,17 @@
+/build/
+/.cache/
+/dist/
+/out/
+*.deb
+*.o
+*.a
+*.wav
+*.bmp
+*.png.tmp
+.env*
+.DS_Store
+*.swp
+/build-*
+
+/.*.swp
+/.#*

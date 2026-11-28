@@ -1,0 +1,6 @@
+# Third-party notices
+
+- [CardputerZero application template](https://github.com/CardputerZero/Template) at `477fa6d217b683e3084c361a757f03dc8ca9f753`. MIT, Copyright (c) 2026 M5Stack CardputerZero Community. The project includes an adapted BSP toolchain and follows the template's Linux fbdev and APPLaunch conventions. The original toolchain copyright header is retained. See `licenses/CardputerZero-Template-MIT.txt`. No CardputerZero demo screenshots, icons, audio or fonts are included.
+- [LVGL 9.5.0](https://github.com/lvgl/lvgl) at `85aa60d18b3d5e5588d7b247abf90198f07c8a63`. MIT, see `licenses/LVGL-MIT.txt`. The application uses LVGL's built-in Montserrat fonts. The built-in font implementation and assets come from that LVGL checkout; see `licenses/Montserrat-OFL.txt`.
+- [miniaudio 0.11.25](https://github.com/mackron/miniaudio) at `9634bedb5b5a2ca38c1ee7108a9358a4e233f14d`. Used under its MIT No Attribution alternative; the complete upstream license is retained in `licenses/miniaudio-LICENSE.txt`.
+- [SDL2](https://github.com/libsdl-org/SDL) is a dynamically linked, zlib-licensed desktop-only dependency provided by the host. It is not bundled in this repository and is not used on the Cardputer Zero.

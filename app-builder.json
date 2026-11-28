@@ -1,0 +1,37 @@
+{
+  "package_name": "tunerzero",
+  "version": "0.1.0-1",
+  "app_name": "TunerZero",
+  "bin_name": "tunerzero",
+  "description": "Offline instrument tuner for the M5Stack Cardputer Zero",
+  "store": {
+    "summary": "Offline instrument tuner for Cardputer Zero.",
+    "description": "Tune one string at a time using the Cardputer Zero’s built-in microphone. Chromatic mode shows the nearest note, the measured frequency in Hz and the error in cents. Instrument mode gives you a fixed target for each string or course. Choose from 12 presets for guitar, violin, mandolin, five-string banjo, Irish tenor banjo and Irish bouzouki, including Drop D, DADGAD, Open G and Open D for guitar.\n\nUse the reference tone to tune by ear, and shift it up an octave or two to hear low notes on the small speaker. Adjust A4 from 415 to 466 Hz in 0.1 Hz steps. Your last settings are saved on the device. Audio is processed locally in memory; TunerZero never records, transmits or stores audio.\n\nDeveloped for Tartanleaf.com by Greg Weir VA1GW",
+    "categories": [
+      "Media"
+    ],
+    "screenshots": [
+      "screenshots/chromatic.png",
+      "screenshots/drop-d.png",
+      "screenshots/reference-tone.png",
+      "screenshots/irish-tenor-banjo.png"
+    ],
+    "icon": "packaging/icon.png",
+    "license": "MIT",
+    "source_repo": "https://github.com/gregweir/TunerZero",
+    "author": {
+      "github": "gregweir",
+      "display_name": "Greg Weir VA1GW"
+    },
+    "share_code": "TUNZ",
+    "permissions": {
+      "camera": false,
+      "microphone": true,
+      "imu": false,
+      "network": false,
+      "additional_hardware": false,
+      "background_service": false,
+      "external_display": false
+    }
+  }
+}

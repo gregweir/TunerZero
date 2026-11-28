@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>TunerZero icon</title>
+  <rect width="256" height="256" rx="46" fill="#10252c"/>
+  <rect x="20" y="20" width="216" height="216" rx="32" fill="none" stroke="#18353e" stroke-width="6"/>
+  <!-- tuner meter arc with an in-tune zone, right of centre -->
+  <path d="M 80 140 A 92 92 0 0 1 220 140" fill="none" stroke="#18353e" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 124 112 A 92 92 0 0 1 176 112" fill="none" stroke="#88e4c4" stroke-width="12" stroke-linecap="round"/>
+  <!-- needle at a slightly-sharp point -->
+  <line x1="150" y1="205" x2="174" y2="118" stroke="#ffdf9f" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="150" cy="205" r="13" fill="#ffdf9f"/>
+  <!-- quarter note: filled notehead with straight stem -->
+  <g fill="#88e4c4">
+    <ellipse cx="58" cy="194" rx="22" ry="15"/>
+    <rect x="71" y="112" width="9" height="84" rx="4"/>
+  </g>
+</svg>
