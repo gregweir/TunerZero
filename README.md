@@ -1,5 +1,7 @@
 # TunerZero
 
+[![Latest release](https://img.shields.io/github/v/release/gregweir/TunerZero?label=release)](https://github.com/gregweir/TunerZero/releases/latest) [![MIT licence](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Developed for Tartanleaf.com by Greg Weir VA1GW
 
 Offline instrument tuner for **M5Stack Cardputer Zero** (Linux/aarch64, Raspberry Pi CM0). This is not firmware for the ESP32 Cardputer or Cardputer ADV.
@@ -11,6 +13,17 @@ The 12 presets cover standard guitar, Drop D, DADGAD, Open G and Open D; standar
 Press Space for a reference tone. The small speaker can be hard to hear on low strings, so Tab raises the tone by one or two octaves without changing the meter’s tuning target. Set A4 between 415 and 466 Hz in 0.1 Hz steps. Backspace resets it to 440 Hz. The app remembers your settings in `$XDG_CONFIG_HOME/tunerzero/state` (default: `~/.config/tunerzero/state`).
 
 Audio is processed locally in memory; TunerZero never records, transmits or stores audio. There is no networking, no telemetry and no background service.
+
+## Install on Cardputer Zero
+
+Download the ARM64 `.deb` and `SHA256SUMS` from the [latest GitHub release](https://github.com/gregweir/TunerZero/releases/latest).
+On the Cardputer Zero, put both files in the same directory and run
+`sha256sum -c SHA256SUMS`. If the checksum passes, install the downloaded file
+with `sudo apt install ./<filename>.deb`, replacing `<filename>.deb` with the
+actual filename. Open **TunerZero** from APPLaunch. The GitHub download does not
+require the Cardputer Zero Store.
+
+## Controls
 
 | Key | Action |
 | --- | --- |
@@ -48,6 +61,6 @@ These 320 × 170 captures are from the simulator and use test input.
 
 ## Cardputer Zero build
 
-See [device validation and packaging](docs/DEVICE-TEST.md) for the ARM64 build, launcher package and hardware test checklist. An App Store listing is not yet available. Desktop pitch tests do not establish absolute microphone accuracy on the device.
+See [device validation and packaging](docs/DEVICE-TEST.md) for the ARM64 build, launcher package and hardware test checklist. Desktop pitch tests do not establish absolute microphone accuracy on the device.
 
 Project source is MIT-licensed; preserve the notices when sharing or adapting it. See [LICENSE](LICENSE) and [third-party notices](THIRD-PARTY-NOTICES.md).
